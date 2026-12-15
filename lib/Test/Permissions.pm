@@ -30,11 +30,11 @@ Test::Permissions - Find out whether chmod can really take access away, so tests
 
 =head1 VERSION
 
-0.001.3
+0.001.4
 
 =cut
 
-our $VERSION = '0.001.3';
+our $VERSION = '0.001.4';
 
 # One tag per family of functions.  A new family gets its own tag and
 # prefix, and is added to :all.

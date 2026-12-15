@@ -1,6 +1,6 @@
 Revision history for Test-Permissions
 
-0.001.4
+0.001.4	Tue Dec 15 07:11:20 AM EST 2026
 	[ Enhancements ]
 	- The minimum Perl is now 5.010 (was 5.026), following
 	  Params::Validate::Strict 0.44

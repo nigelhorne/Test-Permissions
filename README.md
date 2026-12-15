@@ -4,7 +4,7 @@ Test::Permissions - Find out whether chmod can really take access away, so tests
 
 ## Version
 
-0.001.3
+0.001.4
 
 ## Synopsis
 
