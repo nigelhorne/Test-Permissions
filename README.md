@@ -1361,7 +1361,7 @@ scratch files, and because perl on Windows reports a read-only file as
 `unshare -r`), giving the file away fails and the answer is 0 with
 `reason_setup_failed`.
 - Reasons embed the system's error text in the current locale.
-- Needs perl 5.26 or later, because Params::Validate::Strict does.
+- Needs perl 5.10 or later.
 
 ## See Also
 

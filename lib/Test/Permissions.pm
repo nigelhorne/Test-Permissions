@@ -2,6 +2,8 @@ package Test::Permissions;
 
 use strict;
 use warnings;
+# Older perls warn on any stat or -d of a name with a newline in it
+no warnings 'newline';
 use autodie qw(:all);
 
 # Nothing is imported: every external function is called by its full name,
@@ -2567,7 +2569,7 @@ C<reason_setup_failed>.
 
 =item * Reasons embed the system's error text in the current locale.
 
-=item * Needs perl 5.26 or later, because Params::Validate::Strict does.
+=item * Needs perl 5.10 or later.
 
 =back
 

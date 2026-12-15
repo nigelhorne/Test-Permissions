@@ -44,7 +44,7 @@ WriteMakefile(
 		'File::Temp' => 0,
 		'IPC::System::Simple' => 0,	# needed by autodie qw(:all)
 		'Params::Get' => 0.17,
-		'Params::Validate::Strict' => '0.40',	# rejects undef for a required string with min
+		'Params::Validate::Strict' => '0.44',	# rejects undef for a required string with min
 		'Readonly' => 0,
 		'Return::Set' => 0,
 		'Test::More' => 0,	# skip_unless_can_revoke calls Test::More::skip
@@ -79,7 +79,7 @@ WriteMakefile(
 			}
 		},
 	},
-	# Params::Validate::Strict (and so Return::Set) needs 5.026.  The module
-	# itself needs only 5.010 (//=), and Test::Mockingbird needs 5.016.
-	MIN_PERL_VERSION	=> '5.026'
+	# The module needs 5.010 (//=).  Test::Mockingbird, used only by the
+	# tests, needs 5.016.
+	MIN_PERL_VERSION	=> '5.010'
 );
