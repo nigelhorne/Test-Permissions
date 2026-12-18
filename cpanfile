@@ -15,7 +15,7 @@ requires 'Params::Validate::Strict', '0.44';   # rejects undef for a required st
 requires 'Readonly';
 requires 'Return::Set';
 requires 'Test::More';   # skip_unless_can_revoke calls Test::More::skip
-requires 'autodie';
+requires 'autodie', '2.14';   # chmod/chown are autodie-wrapped, and partial failures throw
 
 on 'configure' => sub {
 	requires 'ExtUtils::MakeMaker', '6.64';   # Minimum version for TEST_REQUIRES

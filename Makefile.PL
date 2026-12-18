@@ -34,7 +34,7 @@ WriteMakefile(
 		'Test::Returns' => 0.04,
 		'Test::Warnings' => 0,
 	}, PREREQ_PM => {
-		'autodie' => 0,
+		'autodie' => '2.14',	# chmod/chown are autodie-wrapped, and partial failures throw
 		'Carp' => 0,
 		'Cwd' => 0,
 		'Errno' => 0,

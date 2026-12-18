@@ -1,5 +1,11 @@
 Revision history for Test-Permissions
 
+0.001.5	Thu Dec 17 07:34:31 PM EST 2026
+	[ Bug Fixes ]
+	- Require autodie 2.14, so chmod and chown throw on failure.
+	  This fixes the t/function.t and t/path.t test failures on
+	  Perl 5.16.3, which bundles autodie 2.10.
+
 0.001.4	Tue Dec 15 07:11:20 AM EST 2026
 	[ Enhancements ]
 	- The minimum Perl is now 5.010 (was 5.026), following
